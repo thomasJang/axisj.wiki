@@ -4,7 +4,7 @@ directory image sample
 Please download AXISJ.
 Download available on https://github.com/axisj-com/axisj.
 
-You can find '_AXJ' folder from the downloaded files. Place it in the folder of your current project. As can be seen from the image on the right, '_AXJ' folder can be placed just under the root folder. The location of the folder can be changed, but you need to change the folder path when you link if the folder is located under other folders not the root folder. Please keep in mind that '_AXJ' folder is assumed to be right under the root folder in the following example below. 
+You can find '_AXJ' or 'axisj' folder from the downloaded files. Place it in the folder of your current project. As can be seen from the image on the right, '_AXJ' or 'axisj' folder can be placed just under the root folder. The location of the folder can be changed, but you need to change the folder path when you link if the folder is located under other folders not the root folder. Please keep in mind that '_AXJ' folder is assumed to be right under the root folder in the following example below. 
 
 You need to link the CSS and JS files of AXISJ to be used commonly in the coding of the page you are working on.
 
