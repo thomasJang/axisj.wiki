@@ -1,1 +1,2 @@
-http://www.axisj.com
+Opensource Javascript UI Framework - AXISJ
+https://www.axisj.com
