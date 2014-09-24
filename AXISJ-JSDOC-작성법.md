@@ -123,8 +123,9 @@
 ```
 /**
  * @method AXScroll.moveTo
- * @param {Number} x - scrollTop position (optional)
- * @param {Number} y - scrollLeft position (optional)
+ * @param {Number} x - scrollTop position
+ * @param {Number} [y] - scrollLeft position // optional 파라미터이면 []로 감싸줍니다.
+ * @param {Number} [y=0] - scrollLeft position // optional이고 기본값이 0 이면 이렇게~
  * @returns {AXScroll}
  * @description 스크롤위치를 이동시킵니다.
  * @example
