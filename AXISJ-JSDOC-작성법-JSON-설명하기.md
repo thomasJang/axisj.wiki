@@ -2,22 +2,19 @@
 // grid config description
 var gridConfig = {
 	targetID: {String} - elementTargetID,
-	theme: [String=AXGrid] - CSS Class 이름,
-	fixedColSeq: [Number=0],
-	fitToWidth: [Boolean=false]
-	width: [Number("px"|'%')="auto"] - "100%", "500px", "auto"지정하면 트리의 너비만큼 단일 컬럼의 너비가 자동 맞춤 처리됩니다.
-	align: [String="left"(left|center|right)] - 정렬방식 지정
+	theme: {String} [=AXGrid] - CSS Class 이름,
+	fixedColSeq: {Number} [=0],
+	fitToWidth: {Boolean} [=false]
+	width: {(String|Number)} [=auto] - 100px, 100%, 100을 넣으면 px붙습니다.
+	align: {String} [=left] - (left|center|right)
 };
 ```
 
 ```
-Required value : {}
-Option value : []
+value type : {}
+default value : [=]
 
-key : {data type} - description
-key : [data type = Default value] - description
-key : [data type = Default value(value 1|value 2|value 3| ... |value N) ] - description
-key : [data type(postfix 1|postfix 2| ... |postfix N) = Default value] - description
+key : {value type} [[=기본값]][ - description]
 ```
 
 
