@@ -110,7 +110,7 @@
 /**
  * @method // 클래스.메소드명 or 네임스페이스.메소드명
  * @param {type} [optinalname=default] - desc
- * @param {(string|string[])} [somebody=John Doe] - Somebody's name, or an array of names
+ * @param {(string|string[])} [somebody=John Doe] - desc
  * @returns {type} name
  * @description 설명
  * @example
@@ -127,6 +127,7 @@
  * @param {Number} x - scrollTop position
  * @param {Number} [y] - scrollLeft position // optional 파라미터이면 []로 감싸줍니다.
  * @param {Number} [y=0] - scrollLeft position // optional이고 기본값이 0 이면 이렇게~
+ * @param {(string|string[])} [z=("John Doe"|["apple", "banana"])] - optional 파라미터로 문자열 or 문자열 배열이 올 수 있음
  * @returns {AXScroll}
  * @description 스크롤위치를 이동시킵니다.
  * @example
