@@ -137,4 +137,3 @@
  */
 ```
 
-myTree.setList(Array | AJAXconfigs);
