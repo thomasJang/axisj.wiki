@@ -110,6 +110,7 @@
 /**
  * @method // 클래스.메소드명 or 네임스페이스.메소드명
  * @param {type} [optinalname=default] - desc
+ * @param {(string|string[])} [somebody=John Doe] - Somebody's name, or an array of names
  * @returns {type} name
  * @description 설명
  * @example
@@ -134,3 +135,5 @@
 ` ``
  */
 ```
+
+myTree.setList(Array | AJAXconfigs);
