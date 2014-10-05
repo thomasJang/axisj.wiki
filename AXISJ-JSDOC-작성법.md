@@ -137,3 +137,12 @@
  */
 ```
 
+### - 사용안함
+메서드 또는 클래스를 더 이상 사용하지 않는 경우 사용합니다.
+deprecated를 사용하는 경우 반드시 see를 같이 사용해서 대안을 제시합니다.
+```
+/**
+ * @deprecated AXModal.openI
+ * @see AXModal.open
+ */
+```
