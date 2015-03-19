@@ -114,9 +114,9 @@
  * @returns {type} name
  * @description 설명
  * @example
-` ``js
-
-` ``
+ * ` ``js
+ * 
+ * ` ``
  */
 ```
 
