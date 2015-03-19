@@ -57,18 +57,18 @@
  * AXISJ UI 등에 기본값으로 사용되는 설정 변수
  * @namespace {Object} AXConfig
  * @example
- ` ``
- AXconfig.weekDays = [{label:""},..];
- AXConfig.AXReq.contentType = "";
- // 처럼 기본값을 수정할 수 있습니다.
- // .net 에서 webMethod를 이용하여 개발할 때는 다음의 설정을 권장합니다.
- AXConfig.AXReq.okCode = "00";
- AXConfig.AXReq.contentType = "application/json; charset=utf-8";
- AXConfig.AXReq.dataSendMethod = "json";
- AXConfig.AXReq.resultFormatter = function () {
-	return this.d.object();
- };
- ` ``
+ * ` ``
+ * AXconfig.weekDays = [{label:""},..];
+ * AXConfig.AXReq.contentType = "";
+ * // 처럼 기본값을 수정할 수 있습니다.
+ * // .net 에서 webMethod를 이용하여 개발할 때는 다음의 설정을 권장합니다.
+ * AXConfig.AXReq.okCode = "00";
+ * AXConfig.AXReq.contentType = "application/json; charset=utf-8";
+ * AXConfig.AXReq.dataSendMethod = "json";
+ * AXConfig.AXReq.resultFormatter = function () {
+ * 	return this.d.object();
+ * };
+ * ` ``
  */
 ```
 처럼 선언할 수 있습니다.
@@ -88,18 +88,18 @@
  * AXTree default config
  * @member AXConfig.AXTree
  * @example
- ` ``json
- AXTree: {
-	fitToWidthRightMargin: 10,
-	fitToWidth: false,
-	pageSize: 10,
-	pageHeight: 400,
-	keyResult: "result",
-	keyTree: "tree",
-	keyList: "list",
-	emptyListMSG: "목록이 없습니다."
-}
- ` ``
+ * ` ``json
+ * AXTree: {
+ * 	fitToWidthRightMargin: 10,
+ * 	fitToWidth: false,
+ * 	pageSize: 10,
+ * 	pageHeight: 400,
+ * 	keyResult: "result",
+ * 	keyTree: "tree",
+ * 	keyList: "list",
+ * 	emptyListMSG: "목록이 없습니다."
+ * }
+ * ` ``
  */
 ```
 와 같이 내용을 기술해 줍니다.
@@ -131,9 +131,9 @@
  * @returns {AXScroll}
  * @description 스크롤위치를 이동시킵니다.
  * @example
-` ``
- myUIScroll.moveTo();
-` ``
+ * ` ``
+ *  myUIScroll.moveTo();
+ * ` ``
  */
 ```
 
